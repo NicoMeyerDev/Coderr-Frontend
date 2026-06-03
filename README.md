@@ -20,6 +20,23 @@ Dieses Projekt ist ein einfaches Frontend, das mit **Vanilla JavaScript** (reine
 3. Rechtsklicke auf die Datei `index.html` und wähle **Open with Live Server**, um das Projekt zu starten.
 
 ---
+## Backend Repository
+
+Das zugehörige Backend befindet sich hier:
+
+(https://github.com/NicoMeyerDev/coderr-Backend)
+
+---
+
+## Projektziel
+
+KanMind wurde entwickelt, um Projekte, Aufgaben und Workflows übersichtlich in einer Kanban-Struktur zu organisieren und gleichzeitig praktische Erfahrungen in der Entwicklung moderner Webanwendungen mit Frontend und Backend zu sammeln.
+
+
+
+
+
+
 
 ## Ziel des Projekts
 
@@ -33,7 +50,10 @@ Dieses Frontend wurde bewusst mit **Vanilla JavaScript** erstellt, um die folgen
 
 ## Hinweis
 
-Dieses Projekt ist **ausschließlich für Schüler der Developer Akademie** gedacht und nicht zur freien Nutzung oder Weitergabe freigegeben.
+📄 Hinweis
+
+Das Frontend basiert auf einer Vorlage der Developer Akademie und wurde im Rahmen der Weiterbildung bereitgestellt.
+Die Rechte am ursprünglichen Frontend-Design und den bereitgestellten Ausgangsdateien liegen bei der Developer Akademie. Dieses Repository dient ausschließlich zu Lern-, Demonstrations- und Portfoliozwecken.
 
 ---
 
